@@ -2,7 +2,7 @@ The list of commands available in `fur`. Commands might have their own dedicated
 
 <br>
 
-- **open-remote**
+#### **open-remote**
 
 Usage: `fur open-remote [--branch=branch_override]`
 
@@ -10,7 +10,7 @@ Opens the repository's remote URL in the right branch, when applicable. A branch
 
 <br>
 
-- **recommit**
+#### **recommit**
 
 Usage: `fur recommit [git commit options]`
 
@@ -18,7 +18,7 @@ Soft-resets the last commit and make another commit including the currently stag
 
 <br>
 
-- **issues**
+#### **issues**
 
 Usage: `fur issues`
 
@@ -26,7 +26,7 @@ Opens the issues page for the repository on the remote's website.
 
 <br>
 
-- **pull-requests**
+#### **pull-requests**
 
 Usage: `fur pull-requests`
 
@@ -34,7 +34,7 @@ Opens the pull requests page for the repository on the remote's website.
 
 <br>
 
-- **create-pull-request**
+#### **create-pull-request**
 
 Usage: `fur create-pull-request`
 
