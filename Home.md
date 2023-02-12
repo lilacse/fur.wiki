@@ -2,4 +2,4 @@
 
 <br>
 
-To learn more about the commands, visit [Commands](https://github.com/lilacse/fur/wiki/Commands)
+To learn about setup, visit [Setup](https://github.com/lilacse/fur/wiki/Setup). To learn more about the commands, visit [Commands](https://github.com/lilacse/fur/wiki/Commands)
