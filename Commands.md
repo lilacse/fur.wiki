@@ -36,6 +36,14 @@ Opens the pull requests page for the repository on the remote's website.
 
 #### **create-pull-request**
 
-Usage: `fur create-pull-request`
+Usage: `fur create-pull-request [--from source_repo] [--to target_repo]` 
 
 Opens the create pull request page for the repository on the remote's website.
+
+<br>
+
+#### **issue**
+
+Usage: `fur issue issue_number`
+
+Opens the issue page for the given issue number for the repository on the remote's website.
