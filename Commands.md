@@ -44,6 +44,6 @@ Opens the create pull request page for the repository on the remote's website.
 
 #### **issue**
 
-Usage: `fur issue issue_number`
+Usage: `fur issue <issue_number>`
 
 Opens the issue page for the given issue number for the repository on the remote's website.
