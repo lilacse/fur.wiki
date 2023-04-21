@@ -1,4 +1,4 @@
-The list of commands available in `fur`. Commands might have their own dedicated wiki pages to tell more information about them.**Note**: This page is not very quickly updated - always refer to the `help` command in `fur` for the latest list!
+The list of commands available in `fur`. Commands might have their own dedicated wiki pages to tell more information about them. **Note**: This page is not very quickly updated - always refer to the `help` command in `fur` for the latest list!
 
 <br>
 
