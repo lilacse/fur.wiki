@@ -1,8 +1,6 @@
-`fur` is consisted of pure shell scripts, so there isn't a lot to do to start using it. 
-
 ### Dependencies
 
-`fur` requires a POSIX-compatible shell and GNU versions of some extremely common command line tools such as `getopt`, `sed`, `grep`, `realpath`, `cut`, and some others. Functionality is mostly checked on Bash on Fedora and Git Bash on Windows, but other shells and environments should also work as long as the dependencies are fulfilled. You might be able to use `fur` without GNU versions of those command line tools, but some functions might not work as expected (mainly a problem with `getopt`). Currently there are no plans to break free from this dependency, because... well, it's pain. 
+`fur` requires Python 3.10 or higher to run. Make sure that it is available on your system before trying to run `fur`. Future work might be done to allow configuring for a specific Python version to be used through one way or another, but for now the launcher scripts simply look for a `python3` executable on Linux, or run the `py` command on Windows. 
 
 On Linux, you also need `xdg-open`. `fur` likely doesn't work on WSL because of this, but if you can workaround it and make `xdg-open` a thing on your setup, then it should be fine. This dependency might be dropped in the future when `fur` becomes configurable and you can set a default browser to be used with `fur` manually, but for now, you need it. 
 
@@ -14,7 +12,7 @@ After that,
 
 #### On Windows
 
-You should be able to directly call `fur.sh` in Git Bash or other shells after adding the repository's folder into PATH. That is basically it - the only optional step after this is to [add an alias to it](https://stackoverflow.com/a/37104593) so you can type `fur open-remote` instead of `fur.sh open-remote`. 
+You should be able to directly call `fur` in any console after adding the cloned folder to path (tested in Command Prompt, PowerShell Core, Elvish, Git Bash). Not much additional setup to be done here. 
 
 #### On Linux
 
